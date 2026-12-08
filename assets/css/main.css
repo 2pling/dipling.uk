@@ -4,16 +4,15 @@
 
 body {
   background-color: black;
-  color: lime;
+  color: white;
   font-family: 'Courier New', Courier, monospace;
 }
 
 a {
-  color: lime;
+  color: white;
 }
 
 header {
-  background-image: url(/assets/images/bg.gif);
   text-align: center;
   font-size: 35px;
 }
